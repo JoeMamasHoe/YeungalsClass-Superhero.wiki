@@ -17,3 +17,10 @@
 * Base Attacks (punch, kick, etc.)
 * Special Moves (Character/Affiliation Based)
 * Ultimate Move (Charges Up *character specific*)
+
+***
+               TOWER:
+* Tower levels == battle pass levels
+* around 20-ish (maybe)
+* unlock moves in the pass
+* final level is against secret clone fighter of Mr. Yuengel, Mr. Mullroy
