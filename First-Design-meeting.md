@@ -1,13 +1,13 @@
-Welcome to the YeungalsClass-Superhero 
+Welcome to the YeungelsClass-Superhero 
 
-Name - Yunguels Jungle Battlegrounds
+Name - Yungels Jungle Battlegrounds
 
 5 Hero's
+  - 
   -
   -
   -
-  -
-  -
+  - 
 5 Villain's  
   -
   -
@@ -17,7 +17,18 @@ Name - Yunguels Jungle Battlegrounds
 3 Arenas
   - Moon 
   - City 
-  - Colosseum 
+  - Yungels Jungle 
+
+Modes:
+  - Single Player (Against CPU)
+  - Two Player 
+
+Battle Pass:
+  - Name?
+  -
+  -
+  -
+  -
 
 
 
