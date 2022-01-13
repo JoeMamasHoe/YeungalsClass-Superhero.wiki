@@ -16,4 +16,4 @@
               ABILITIES:
 * Base Attacks (punch, kick, etc.)
 * Special Moves (Character/Affiliation Based)
-* Ultimate Move (Charges Up *character specific*
+* Ultimate Move (Charges Up *character specific*)
