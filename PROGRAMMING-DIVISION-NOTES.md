@@ -24,3 +24,8 @@
 * around 20-ish (maybe)
 * unlock moves in the pass
 * final level is against secret clone fighter of Mr. Yuengel, Mr. Mullroy
+
+***
+               BATTLE PASS:
+* Ryan is the merchant character in the battle pass menu
+* Ryan will have voice lines that play (Welcome, goodbye, etc.)
